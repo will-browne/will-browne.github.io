@@ -21,7 +21,9 @@ UniSuper will.browne@qut.edu.ac (note .ac) usual pwd
 
 ARC RMS - Usual qut_long 8
 
-<!-- do not share! CSIRO 323500-0061/08 79047383 -->
+<!-- do not share! CSIRO 323500-0061/08 79047383 
+[QCR](324911-0001/07)
+-->
 
 ## Finances
 

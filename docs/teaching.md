@@ -127,6 +127,7 @@ and [Matplotlib](https://matplotlib.org/stable/gallery/statistics/confidence_ell
 [Tjeard- notes](https://drive.google.com/drive/folders/1lStAXXUKfmzD7QindWjAmFrebjg2o27f)
 
 ## Support
+[Michael allies training](https://www.michaeljeh.com/)
 [MATE](https://matebystander.edu.au/)
 [Blackcard](https://www.theblackcard.com.au/)
 [GEMS](https://qutgems.wixsite.com/gems)

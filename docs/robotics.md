@@ -38,6 +38,7 @@
 [Arm counter balance](https://www.hocoma.com/solutions/armeo-spring/)
 [Body support](https://www.motekmedical.com/)
 [Early papers](https://jneuroengrehab.biomedcentral.com/articles/10.1186/1743-0003-3-12) & FLEXO-Ar
+[Robotic Hand](https://www.orcahand.com/)
 
 [Robot Hand Testing](https://srl-ethz.github.io/POMDAR/)
 

@@ -39,6 +39,9 @@
 [Body support](https://www.motekmedical.com/)
 [Early papers](https://jneuroengrehab.biomedcentral.com/articles/10.1186/1743-0003-3-12) & FLEXO-Ar
 
+[Robot Hand Testing](https://srl-ethz.github.io/POMDAR/)
+
+
 (For links to Stroke clubs, please see Teaching)
 
 ## SLAM

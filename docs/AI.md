@@ -86,6 +86,8 @@
 
 [XAI Shapley values](https://shap.readthedocs.io/en/latest/example_notebooks/overviews/An%20introduction%20to%20explainable%20AI%20with%20Shapley%20values.html)
 
+[Games Automata Play](https://games-automata-play.com/blog/)
+
 ### RAG
 [Meta](https://ai.meta.com/blog/retrieval-augmented-generation-streamlining-the-creation-of-intelligent-natural-language-processing-models/), 
 [NVIDIA](https://blogs.nvidia.com/blog/what-is-retrieval-augmented-generation/)

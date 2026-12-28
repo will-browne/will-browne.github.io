@@ -17,6 +17,7 @@ Please note that many of these require invitations, so are not generally accessi
 
 ### Equity
 [FoE Equity Committee sharepoint](https://connectqutedu.sharepoint.com/teams/FOE_COM_FoEEquityCommittee)
+[Health & Eng Grants](https://connectqutedu.sharepoint.com/teams/ACA_PRO_LGBTIQAStudentExperiencesProject/Shared%20Documents/Forms/AllItems.aspx?id=%2Fteams%2FACA%5FPRO%5FLGBTIQAStudentExperiencesProject%2FShared%20Documents%2FGeneral%2FGrant%20Application&viewid=218b80b1%2D5833%2D4a58%2D8f78%2Dec448e401834)
 
 ### HoS
 [Service roles](https://connectqutedu.sharepoint.com/:x:/r/teams/msteams_6f872a/_layouts/15/Doc.aspx?sourcedoc=%7B24223AC6-E706-4144-BAF8-0A197C90EA2C%7D&file=2026%20EER%20Service%20Roles.xlsx&action=default&mobileredirect=true)

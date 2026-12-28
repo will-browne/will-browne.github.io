@@ -54,7 +54,7 @@
 
 [Unweildly bench](https://crossstyle.github.io/UnwieldyBench/)
 
-## OSs and Languages
+## OSs, Sims and Languages
 [WSL](https://www.omgubuntu.co.uk/how-to-install-wsl2-on-windows-10) Linux on Windows
 [WSL 2](https://www.windowscentral.com/how-install-wsl2-windows-10)
 
@@ -65,6 +65,8 @@
 [RoboDK](https://robodk.com/download)
 
 [Isaac Gym](https://developer.nvidia.com/isaac-gym)
+
+[MuJoCo Playground](https://playground.mujoco.org/)
 
 ### ROS
 [Docker + ROS](https://roboticseabass.com/2021/04/21/docker-and-ros/)

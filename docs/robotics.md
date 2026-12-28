@@ -188,6 +188,8 @@
 
 [Top engineers](https://www.consultclarity.org/post/leaders-mechanical-engineering-australia-new-zealand)
 
+[Anthony Franze](https://www.anthonyfranze.com/)
+
 ### ARAA
 [Scopus](https://www.scopus.com/sourceid/21100244866#tabs=2)
 
@@ -232,7 +234,6 @@
 [CARES](https://github.com/UoA-CARES/cares_description), 
 [SFTI Robotics](https://github.com/SfTI-Robotic), 
 [SFTI Video](https://www.youtube.com/watch?v=s73Gm1sH1Hc&t=373s), [SfTI summary](https://lincolnagritech.co.nz/our-science/the-issues/productivity/robotics-research-strengthens-relationships/)
-
 
 
 ## Robots!
